@@ -1,28 +1,20 @@
-
 ---
-name: Feature Request
-about: Suggest a new feature or improvement
-title: "[FEATURE] "
-labels: enhancement
+name: Feature request
+about: Suggest an idea for this project
+title: ''
+labels: ''
 assignees: ''
+
 ---
 
-## Feature Description
+**Is your feature request related to a problem? Please describe.**
+A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
 
-Describe the proposed feature.
+**Describe the solution you'd like**
+A clear and concise description of what you want to happen.
 
-## Problem It Solves
+**Describe alternatives you've considered**
+A clear and concise description of any alternative solutions or features you've considered.
 
-What limitation or problem does this feature address?
-
-## Proposed Solution
-
-Explain how you expect the feature to work.
-
-## Expected Benefits
-
-How would it improve the project?
-
-## Additional Context
-
-Add screenshots, examples, or references if available.
+**Additional context**
+Add any other context or screenshots about the feature request here.
